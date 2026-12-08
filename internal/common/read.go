@@ -8,7 +8,7 @@ import (
 )
 
 func ReadInputFile() string {
-	input := flag.String("word", "foo", "a string")
+	input := flag.String("input", "", "Input file name")
 	flag.Parse()
 
 	if input == nil || *input == "" {
